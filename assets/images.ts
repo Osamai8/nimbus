@@ -1,0 +1,15 @@
+export const castleImage = "/nimbus-images/nimbus-castle.png";
+export const mountainLayerImage = "/nimbus-images/nimbus-mountain-layer_original.png";
+export const cloudLayerImage = "/nimbus-images/nimbus-cloud-layer.png";
+export const compassMark = "/nimbus-images/nimbus-compass-mark.webp";
+export const chamberWalnut = "/nimbus-images/nimbus-chamber-walnut.webp";
+export const chamberObservatory = "/nimbus-images/nimbus-chamber-observatory.webp";
+export const gatheringHall = "/nimbus-images/nimbus-gathering-hall.webp";
+export const groundsImage = '/nimbus-images/ground-map.png';
+export const terraceDiningImage = '/nimbus-images/lower-dining-terrace.png';
+export const diningHallImage = '/nimbus-images/dining-hall.png';
+export const courtyardImage = '/nimbus-images/courtyard.png';
+export const libraryImage = '/nimbus-images/library.png';
+export const bridgeImage = '/nimbus-images/bridge.png';
+export const scriptoriumImage = '/nimbus-images/scriptorium.png';
+export const lookoutTerraceImage = '/nimbus-images/lookout-terrace.png';
